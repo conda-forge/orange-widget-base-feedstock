@@ -1,5 +1,5 @@
 {% set name = "orange-widget-base" %}
-{% set version = "4.29.0" %}
+{% set version = "4.30.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 9bbd8a701404a21347e4302a857baf63224d4ed9488d33bc7554fc7aef995b5a
+  sha256: e58d0e824524eaa8b7deb1ee10b9dca730e6b1d28862f7b6cc508c3475031c60
 
 build:
   noarch: python
